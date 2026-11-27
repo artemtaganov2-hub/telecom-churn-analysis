@@ -11,7 +11,7 @@ The dataset (`telecom_users.csv`, ~5,986 records after cleaning) was loaded into
 * **Database & Querying:** SQLite (`sqlite3`), SQL (CTE, filtering)
 * **Data Manipulation:** Python, `pandas`, `numpy`
 * **Data Visualization:** `matplotlib`, `seaborn`
-* **Statistics & ML:** `scipy` (Pearson correlation), `scikit-learn` (Logistic Regression, Random Forest, Gradient Boosting, Decision Tree, KNN, Stacking, `GridSearchCV`, `StratifiedKFold`), `xgboost`
+* **Statistics & ML:** `scipy` (Pearson correlation), `scikit-learn` (Logistic Regression, Random Forest, Gradient Boosting, Decision Tree, KNN, Stacking, `GridSearchCV`, `StratifiedKFold`)
 
 ---
 
