@@ -42,7 +42,7 @@ The dataset (`telecom_users.csv`, ~5,986 records after cleaning) was loaded into
 ---
 
 ## Repository Structure
-* `churn_analysis.ipynb` — Full Jupyter Notebook containing SQL queries, EDA visualizations, statistical tests, and ML modeling. *(Update filename if needed)*
+* `churn_analysis.ipynb` — Full Jupyter Notebook containing SQL queries, EDA visualizations, statistical tests, and ML modeling.
 * `telecom_users.csv` — Source dataset.
 
 👉 **[Click here to view the full code, charts, and model evaluation in the Jupyter Notebook](./churn_analysis.ipynb)**
