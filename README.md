@@ -1,7 +1,7 @@
 # Telecom Customer Churn Analysis & Prediction
 
 ## Project Overview
-This project explores customer behavior in a telecommunications company (a domain directly relevant to **Orange**) to identify the key drivers of customer churn and build machine learning models capable of predicting at-risk subscribers. 
+This project explores customer behavior in a telecommunications company to identify the key drivers of customer churn and build machine learning models capable of predicting at-risk subscribers. 
 
 The dataset (`telecom_users.csv`, ~5,986 records after cleaning) was loaded into a relational **SQLite** database, queried using SQL (with CTEs), analyzed through Exploratory Data Analysis (EDA), and used to train multiple classification models including a custom Stacking ensemble.
 
